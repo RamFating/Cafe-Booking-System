@@ -31,11 +31,3 @@ https://youtu.be/EabhAZR9k0I
 - Jquery
 - SQL Database
 
-
-## 🚀 About Me
-I'm a full stack developer...
-And an Atckin Solej
-
-
-![Logo](https://i.ibb.co/TLtzz6H/3.png)
-
